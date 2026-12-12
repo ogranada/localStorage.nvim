@@ -13,7 +13,6 @@ end
 
 
 function loadData()
-   local common = require('core.common')
    local ok, rawData = pcall(vim.fn.readfile, storePath)
    if ok and rawData and #rawData > 0 then 
      local storeData = table.concat(rawData, '\n')
